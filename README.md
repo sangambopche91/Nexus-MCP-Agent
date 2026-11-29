@@ -6,6 +6,21 @@ Nexus MCP Agent connects Google's Gemini API with a local MCP server, enabling A
 
 The project demonstrates practical implementation of Agentic AI concepts, MCP communication, tool orchestration, and Python application development.
 
+## Project Demonstration
+
+Watch the complete working demonstration of Nexus MCP Agent:
+
+[![Nexus MCP Agent Demo](docs/screenshots/main-interface.png)](https://youtu.be/qr9Lg48XoMM)
+
+▶️ **[Watch Nexus MCP Agent Demo on YouTube](https://youtu.be/qr9Lg48XoMM)**
+
+The demonstration covers:
+
+- Gemini API integration and AI responses.
+- MCP tool discovery and execution.
+- Calculator tool execution.
+- Tool execution history.
+- Interactive Streamlit interface.
 ---
 
 ## Application Screenshots
